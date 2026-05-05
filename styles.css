@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+}
+
+.main-cont {
+    height: 100vh;
+    width: 100vw;
+}
+
+.content {
+    display: inline-block;
+    width: 60%;
+    margin-top: 22%;
+    padding-left: 136px;
+}
+
+.h-sec {
+    display: inline-block;
+    background-color: rgb(93, 93, 125, 0.16);
+    height: 100vw;
+    position: absolute;
+    width: 40%;
+}
+
+.imglogo {
+    position: relative;
+    top: 216px;
+    right: 137px;
+
+}
+
+h1 {
+    font-size: 70px;
+    line-height: 80px;
+    color: rgba(93, 93, 125, 1);
+    width: 368px;
+    height: 160px;
+}
+
+p {
+    font-size: 28px;
+    line-height: 48px;
+    color: rgba(93, 93, 125, 0.6);
+    margin: 15px 0;
+    width: 540px;
+    height: 144px;
+}
+
+button {
+    background-color: rgba(148, 153, 234, 1);
+    width: 269px;
+    height: 62px;
+    border: none;
+    color:rgba(255, 255, 255, 1);
+    font-size: 24px;
+    line-height: 100%;
+    box-shadow: 0px 10px 24px 0px rgba(148, 153, 234, 0.098);
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+button:active {
+    opacity: 0.6;
+}
+
+header {
+    margin: 24px 0 0 57px;
+}
+
+.l-header {
+    font-size: 28px;
+    line-height: 100%;
+    color: #5D5D7D;
+    text-decoration: none;
+    cursor: pointer;
+    margin-right: 41px;
+}
+
+.l-header:nth-child(2) {
+    opacity: 0.4;
+}
+
+.l-header:hover {
+    opacity: 0.6;
+}
+
+.l-header:active {
+    opacity: 0.8;
+}
+
+
+@media screen and (max-width: 900px) {
+    .content {
+        width: 100%;
+        height: 50%;
+        padding: 0;
+        margin-top: 0;
+    }
+
+    .h-sec {
+        display: block;
+        height: 50%;
+        width: 100%;
+        position: static;
+        padding: 46px 50px;
+    }
+
+    .imglogo {
+        position: static;
+        display: block;
+        max-width: 90%;
+    }
+
+    h1 {
+        font-size: 36px;
+        line-height: 52px;
+        text-align: center;
+        width: 268px;
+        height: 104px;
+        margin: 58px 53px 0 54px;
+        padding: 0 17px
+    }
+
+    p {
+        font-size: 14px;
+        line-height: 24px;
+        width: auto;
+        height: 96px;
+        text-align: center;
+        margin: 15px 40px;
+    }
+
+    button {
+        width: 80%;
+        margin: 0 auto;
+        display: block;
+    }
+
+    header {
+        display: none;
+    }
+}
